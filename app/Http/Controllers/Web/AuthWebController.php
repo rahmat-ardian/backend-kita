@@ -45,6 +45,11 @@ class AuthWebController extends Controller
             return back()->with('error', 'Username atau password salah.')->withInput();
         }
 
+        // Web hanya untuk admin & pimpinan — customer pakai aplikasi mobile
+        if ($user->role === 'customer') {
+            return back()->with('error', 'Akun pelanggan tidak dapat masuk melalui web. Gunakan aplikasi mobile.')->withInput();
+        }
+
         Auth::login($user, $request->boolean('remember'));
         $request->session()->regenerate();
 

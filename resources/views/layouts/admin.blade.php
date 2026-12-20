@@ -5,8 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('title', 'Laundry Management System')</title>
 
-    <!-- Google Font: Source Sans Pro -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- AdminLTE CSS -->
@@ -15,417 +13,341 @@
     <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap4.min.css">
     <!-- SweetAlert2 -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
-
     <!-- Select2 -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2-bootstrap-5-theme@1.3.0/dist/select2-bootstrap-5-theme.min.css">
 
-    <!-- Google Fonts Inter & Montserrat -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 
     <style>
         :root {
-            --primary: #2BB1B1;
-            --secondary: #E0F2F1;
-            --tertiary: #005F73;
-            --dark-bg: #2D3E3A;
+            --accent: #C0152A;
+            --accent-light: #FEE2E2;
+            --accent-mid: #E53E3E;
+            --sidebar-bg: #ffffff;
+            --sidebar-border: #F1F5F9;
+            --text-dark: #1E293B;
+            --text-muted: #64748B;
+            --bg-page: #F8FAFC;
         }
 
         body, .main-sidebar, .nav-link, .card-title, table {
             font-family: 'Inter', sans-serif !important;
         }
 
-        h1, h2, h3, h4, h5, h6, .brand-text, .content-header h1 {
+        h1, h2, h3, h4, h5, h6, .brand-text {
             font-family: 'Montserrat', sans-serif !important;
         }
 
-        /* Complete Unified Admin Sidebar Styling */
-        .main-sidebar, .main-sidebar::before {
-            background-color: var(--tertiary) !important;
-            background: linear-gradient(180deg, #005F73 0%, #004B5B 100%) !important;
-            box-shadow: 4px 0 20px rgba(0, 95, 115, 0.15) !important;
+        /* =====================
+           SIDEBAR — PUTIH
+           ===================== */
+        .main-sidebar,
+        .main-sidebar::before,
+        .sidebar-dark-primary,
+        .sidebar-dark-primary .nav-sidebar .nav-link {
+            background: #ffffff !important;
+            border-right: 1px solid #E8EEF4 !important;
+            box-shadow: 2px 0 16px rgba(0,0,0,0.05) !important;
         }
 
+        /* Override dark sidebar warna teks & icon ke gelap */
+        .sidebar-dark-primary .nav-sidebar .nav-link,
+        .sidebar-dark-primary .nav-sidebar .nav-link p {
+            color: #64748B !important;
+        }
+
+        .sidebar-dark-primary .nav-sidebar .nav-link .nav-icon {
+            color: #94A3B8 !important;
+        }
+
+        .sidebar-dark-primary .nav-header {
+            color: #94A3B8 !important;
+        }
+
+        .sidebar-dark-primary .user-panel .info a {
+            color: #1E293B !important;
+        }
+
+        /* Brand / Logo */
         .brand-link {
-            background: rgba(0, 0, 0, 0.18) !important;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
-            color: #ffffff !important;
-            padding: 1.1rem 1.2rem !important;
+            background: #ffffff !important;
+            border-bottom: 1px solid #F1F5F9 !important;
+            padding: 1rem 1.2rem !important;
             display: flex !important;
             align-items: center !important;
-            gap: 0.75rem !important;
+            gap: 0.65rem !important;
         }
 
-        .brand-link .brand-image {
-            font-size: 1.4rem !important;
-            color: #ffffff !important;
-            margin: 0 !important;
-            opacity: 1 !important;
+        .brand-link .brand-logo-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 1rem;
+            flex-shrink: 0;
         }
-
         .brand-link .brand-text {
             font-family: 'Montserrat', sans-serif !important;
             font-weight: 800 !important;
-            font-size: 1.25rem !important;
-            color: #ffffff !important;
+            font-size: 1.1rem !important;
+            color: var(--text-dark) !important;
             letter-spacing: -0.3px !important;
         }
 
-        /* Sidebar User Panel */
+        /* User panel */
         .user-panel {
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
-            padding: 1rem 1.2rem !important;
+            border-bottom: 1px solid #F1F5F9 !important;
+            padding: 0.9rem 1.2rem !important;
             margin-bottom: 0.5rem !important;
         }
 
         .user-panel .image i {
-            color: #ffffff !important;
-            font-size: 2.2rem !important;
+            color: var(--accent) !important;
+            font-size: 2rem !important;
         }
 
         .user-panel .info {
-            padding-left: 0.8rem !important;
+            padding-left: 0.75rem !important;
         }
 
         .user-panel .info a {
             font-weight: 700 !important;
-            color: #ffffff !important;
-            font-size: 0.95rem !important;
+            color: var(--text-dark) !important;
+            font-size: 0.88rem !important;
         }
 
-        .user-panel .info .badge {
-            background-color: var(--secondary) !important;
-            color: var(--tertiary) !important;
-            font-weight: 700 !important;
-            font-size: 0.75rem !important;
-            padding: 0.25rem 0.65rem !important;
-            border-radius: 9999px !important;
-            margin-top: 0.2rem !important;
-            display: inline-block !important;
+        /* user panel role badge */
+        .user-panel .info .role-badge {
+            display: inline-block;
+            margin-top: 3px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 0.2rem 0.6rem;
+            border-radius: 9999px;
+            background: #FEE2E2;
+            color: var(--accent);
         }
 
-        /* Sidebar Nav Headers */
+        /* Nav Headers */
         .nav-sidebar .nav-header {
-            color: #CBD5E1 !important;
-            font-size: 0.75rem !important;
+            color: #94A3B8 !important;
+            font-size: 0.7rem !important;
             font-weight: 800 !important;
-            letter-spacing: 1.2px !important;
+            letter-spacing: 1.4px !important;
             text-transform: uppercase !important;
-            padding: 1.2rem 1.2rem 0.4rem !important;
+            padding: 1rem 1.2rem 0.35rem !important;
             background: transparent !important;
         }
 
-        /* Sidebar Nav Links */
+        /* Nav Items */
         .nav-sidebar .nav-item {
-            margin-bottom: 0.25rem !important;
-            padding: 0 0.5rem !important;
+            margin-bottom: 0.15rem !important;
+            padding: 0 0.6rem !important;
         }
 
         .nav-sidebar .nav-link {
-            border-radius: 12px !important;
-            padding: 0.65rem 1rem !important;
-            color: rgba(255, 255, 255, 0.88) !important;
-            font-size: 0.9rem !important;
+            border-radius: 10px !important;
+            padding: 0.6rem 0.9rem !important;
+            color: var(--text-muted) !important;
+            font-size: 0.875rem !important;
             font-weight: 500 !important;
-            transition: all 0.2s ease !important;
+            transition: all 0.18s ease !important;
             display: flex !important;
             align-items: center !important;
         }
 
-        .nav-sidebar .nav-link .nav-icon {
-            font-size: 1.1rem !important;
-            width: 1.6rem !important;
+        /* FIX: paksa icon selalu tampil di sidebar-light-primary */
+        .nav-sidebar .nav-link .nav-icon,
+        .sidebar-light-primary .nav-sidebar .nav-link .nav-icon,
+        .sidebar-light-primary .nav-sidebar .nav-item > .nav-link > .nav-icon {
+            display: inline-block !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            font-size: 1rem !important;
+            width: 1.5rem !important;
+            min-width: 1.5rem !important;
             text-align: center !important;
-            margin-right: 0.6rem !important;
-            color: rgba(255, 255, 255, 0.8) !important;
-            transition: color 0.2s ease !important;
+            margin-right: 0.65rem !important;
+            color: #94A3B8 !important;
+            transition: color 0.18s !important;
+            flex-shrink: 0 !important;
         }
 
-        /* Hover State */
+        /* Hover */
         .nav-sidebar .nav-link:hover {
-            background-color: rgba(255, 255, 255, 0.12) !important;
-            color: #ffffff !important;
-            transform: translateX(3px) !important;
+            background: #FFF5F5 !important;
+            color: var(--accent) !important;
         }
 
-        .nav-sidebar .nav-link:hover .nav-icon {
-            color: #ffffff !important;
+        .nav-sidebar .nav-link:hover .nav-icon,
+        .sidebar-light-primary .nav-sidebar .nav-link:hover .nav-icon {
+            color: var(--accent) !important;
         }
 
-        /* ACTIVE Link State - Unified Teal Accent */
+        /* Active */
         .nav-sidebar .nav-item > .nav-link.active,
-        .sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active,
         .sidebar-light-primary .nav-sidebar > .nav-item > .nav-link.active {
-            background: linear-gradient(135deg, #2BB1B1 0%, #009696 100%) !important;
-            color: #ffffff !important;
+            background: var(--accent-light) !important;
+            color: var(--accent) !important;
             font-weight: 700 !important;
-            box-shadow: 0 4px 14px rgba(43, 177, 177, 0.4) !important;
+            box-shadow: none !important;
         }
 
-        .nav-sidebar .nav-item > .nav-link.active .nav-icon {
-            color: #ffffff !important;
+        .nav-sidebar .nav-item > .nav-link.active .nav-icon,
+        .sidebar-light-primary .nav-sidebar > .nav-item > .nav-link.active .nav-icon {
+            color: var(--accent) !important;
         }
 
-        /* Badges inside Sidebar Links */
+        /* Badge in nav */
         .nav-sidebar .nav-link .badge {
-            font-size: 0.75rem !important;
+            font-size: 0.7rem !important;
             font-weight: 700 !important;
             border-radius: 9999px !important;
-            padding: 0.3rem 0.65rem !important;
+            padding: 0.25rem 0.55rem !important;
             margin-left: auto !important;
         }
 
-        /* Custom Button & Card Overrides */
-        .btn-primary, .bg-primary {
-            background-color: var(--tertiary) !important;
-            border-color: var(--tertiary) !important;
-        }
-
-        .btn-primary:hover, .btn-primary:focus {
-            background-color: #004B5B !important;
-            border-color: #004B5B !important;
-        }
-
-        .btn-info, .bg-info {
-            background-color: var(--primary) !important;
-            border-color: var(--primary) !important;
-            color: #ffffff !important;
-        }
-
-        .card-primary.card-outline {
-            border-top-color: var(--tertiary) !important;
-        }
-
-        .card-primary:not(.card-outline) > .card-header {
-            background-color: var(--tertiary) !important;
-        }
-
-        .page-item.active .page-link {
-            background-color: var(--tertiary) !important;
-            border-color: var(--tertiary) !important;
-        }
-
-        .badge-primary {
-            background-color: var(--tertiary) !important;
-        }
-
         /* =====================
-           TOP NAVBAR STYLING
+           TOP NAVBAR
            ===================== */
         .main-header.navbar {
             background: #ffffff !important;
-            border-bottom: 2px solid #E0F2F1 !important;
-            box-shadow: 0 2px 16px rgba(0, 95, 115, 0.08) !important;
-            min-height: 58px !important;
-            padding: 0 1rem !important;
+            border-bottom: 1px solid #F1F5F9 !important;
+            box-shadow: 0 1px 8px rgba(0, 0, 0, 0.05) !important;
+            min-height: 56px !important;
+            padding: 0 1.25rem !important;
         }
 
         .main-header .nav-link {
-            color: #2D3E3A !important;
-            font-weight: 500 !important;
-            font-size: 0.88rem !important;
-            padding: 0 0.85rem !important;
-            height: 58px !important;
+            color: var(--text-muted) !important;
+            font-size: 0.875rem !important;
+            height: 56px !important;
             display: flex !important;
             align-items: center !important;
-            gap: 0.4rem !important;
-            transition: color 0.2s !important;
-        }
-
-        .main-header .nav-link:hover {
-            color: #005F73 !important;
-        }
-
-        .main-header .pushmenu-btn {
-            width: 36px; height: 36px;
-            border-radius: 10px;
-            background: #F0FAF9;
-            border: none;
-            display: flex; align-items: center; justify-content: center;
-            color: #005F73;
-            cursor: pointer;
-            transition: background 0.2s;
-        }
-
-        .main-header .pushmenu-btn:hover {
-            background: #E0F2F1;
-        }
-
-        /* Navbar brand indicator / page title strip */
-        .navbar-page-indicator {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 0.88rem;
-            font-weight: 600;
-            color: #005F73;
-        }
-
-        .navbar-page-indicator .separator {
-            color: #CBD5E1;
-            font-weight: 300;
-        }
-
-        /* Navbar user chip */
-        .navbar-user-chip {
-            display: flex;
-            align-items: center;
-            gap: 0.55rem;
-            padding: 0.4rem 0.85rem 0.4rem 0.5rem;
-            border-radius: 9999px;
-            background: #F0FAF9;
-            border: 1.5px solid #E0F2F1;
-            color: #005F73;
-            font-size: 0.82rem;
-            font-weight: 700;
-            cursor: pointer;
-            transition: all 0.2s;
-            text-decoration: none;
-        }
-
-        .navbar-user-chip:hover {
-            background: #E0F2F1;
-            color: #004B5B;
-        }
-
-        .navbar-user-chip .avatar-chip {
-            width: 28px; height: 28px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, #2BB1B1, #005F73);
-            display: flex; align-items: center; justify-content: center;
-            color: white;
-            font-size: 0.75rem;
-            font-weight: 800;
-            flex-shrink: 0;
-        }
-
-        /* Navbar action icons */
-        .navbar-icon-btn {
-            width: 36px; height: 36px;
-            border-radius: 10px;
-            background: transparent;
-            border: none;
-            display: flex; align-items: center; justify-content: center;
-            color: #64748B;
-            cursor: pointer;
-            transition: all 0.2s;
-            text-decoration: none;
-        }
-
-        .navbar-icon-btn:hover {
-            background: #F0FAF9;
-            color: #005F73;
-        }
-
-        /* Dropdown menu */
-        .navbar-user-chip + .dropdown-menu {
-            border: none !important;
-            border-radius: 14px !important;
-            box-shadow: 0 8px 30px rgba(0,95,115,0.15) !important;
-            padding: 0.5rem !important;
-            min-width: 200px !important;
-        }
-
-        .navbar-user-chip + .dropdown-menu .dropdown-item {
-            border-radius: 10px !important;
-            padding: 0.6rem 1rem !important;
-            font-size: 0.88rem !important;
-            font-weight: 500 !important;
-            color: #2D3E3A !important;
-            transition: background 0.15s !important;
-        }
-
-        .navbar-user-chip + .dropdown-menu .dropdown-item:hover {
-            background: #F0FAF9 !important;
-            color: #005F73 !important;
         }
 
         /* =====================
-           CONTENT HEADER
+           CONTENT HEADER — PUTIH
            ===================== */
         .content-header {
-            background: linear-gradient(135deg, #005F73 0%, #007A8A 60%, #2BB1B1 100%) !important;
-            padding: 1.1rem 1.5rem !important;
+            background: #ffffff !important;
+            border-bottom: 1px solid #F1F5F9 !important;
+            padding: 1rem 1.5rem !important;
             margin-bottom: 0 !important;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .content-header::before {
-            content: '';
-            position: absolute;
-            top: -30px; right: -30px;
-            width: 120px; height: 120px;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.06);
-            pointer-events: none;
-        }
-
-        .content-header::after {
-            content: '';
-            position: absolute;
-            bottom: -20px; right: 120px;
-            width: 80px; height: 80px;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.04);
-            pointer-events: none;
         }
 
         .content-header h1 {
-            color: #ffffff !important;
-            font-size: 1.3rem !important;
+            color: var(--text-dark) !important;
+            font-size: 1.15rem !important;
             font-weight: 800 !important;
             margin: 0 !important;
-            letter-spacing: -0.3px !important;
-            text-shadow: 0 1px 4px rgba(0,0,0,0.1) !important;
         }
 
         .content-header .breadcrumb {
-            background: rgba(255,255,255,0.15) !important;
-            border-radius: 9999px !important;
-            padding: 0.35rem 1rem !important;
+            background: transparent !important;
+            padding: 0 !important;
             margin: 0 !important;
-            backdrop-filter: blur(4px);
         }
 
         .content-header .breadcrumb-item {
             font-size: 0.8rem !important;
-            font-weight: 500 !important;
-            color: rgba(255,255,255,0.8) !important;
+            color: var(--text-muted) !important;
         }
 
         .content-header .breadcrumb-item a {
-            color: rgba(255,255,255,0.75) !important;
+            color: var(--text-muted) !important;
             text-decoration: none !important;
         }
 
         .content-header .breadcrumb-item a:hover {
-            color: #ffffff !important;
+            color: var(--accent) !important;
         }
 
         .content-header .breadcrumb-item.active {
-            color: #ffffff !important;
-            font-weight: 700 !important;
+            color: var(--accent) !important;
+            font-weight: 600 !important;
         }
 
         .content-header .breadcrumb-item + .breadcrumb-item::before {
-            color: rgba(255,255,255,0.5) !important;
+            color: #CBD5E1 !important;
         }
 
-        /* Content wrapper bg */
+        /* Content wrapper */
         .content-wrapper {
-            background: #F8FAFC !important;
+            background: var(--bg-page) !important;
         }
 
-        /* Spacing below content-header */
         .content {
             padding-top: 1.5rem !important;
         }
 
-        .content-header + .content {
-            padding-top: 1.5rem !important;
+        /* =====================
+           BUTTON & CARD OVERRIDES
+           ===================== */
+        .btn-primary, .bg-primary {
+            background-color: var(--accent) !important;
+            border-color: var(--accent) !important;
+        }
+
+        .btn-primary:hover, .btn-primary:focus {
+            background-color: #9B0E21 !important;
+            border-color: #9B0E21 !important;
+        }
+
+        .btn-info, .bg-info {
+            background-color: var(--accent-mid) !important;
+            border-color: var(--accent-mid) !important;
+            color: #ffffff !important;
+        }
+
+        .card {
+            border: 1px solid #F1F5F9 !important;
+            box-shadow: 0 1px 6px rgba(0,0,0,0.05) !important;
+            border-radius: 12px !important;
+        }
+
+        .card-header {
+            border-radius: 12px 12px 0 0 !important;
+        }
+
+        .card-primary:not(.card-outline) > .card-header {
+            background-color: var(--accent) !important;
+        }
+
+        .card-primary.card-outline {
+            border-top-color: var(--accent) !important;
+        }
+
+        .page-item.active .page-link {
+            background-color: var(--accent) !important;
+            border-color: var(--accent) !important;
+        }
+
+        .badge-primary { background-color: var(--accent) !important; }
+
+        /* user chip navbar */
+        .user-chip-bg { background: #FFF5F5 !important; border-color: #FEE2E2 !important; }
+
+        /* Footer */
+        .main-footer {
+            background: #ffffff !important;
+            border-top: 1px solid #F1F5F9 !important;
+            color: var(--text-muted) !important;
+            font-size: 0.82rem !important;
+            padding: 0.75rem 1.5rem !important;
+        }
+
+        /* Alert success override ke hijau tetap ok, tapi role badge merah */
+        .user-panel .info .role-badge {
+            background: #FEE2E2 !important;
+            color: var(--accent) !important;
         }
     </style>
 
@@ -434,92 +356,98 @@
 <body class="hold-transition sidebar-mini layout-fixed">
 <div class="wrapper">
 
-    <!-- Navbar -->
+    <!-- Top Navbar -->
     <nav class="main-header navbar navbar-expand">
-        <!-- Left navbar links -->
-        <ul class="navbar-nav align-items-center" style="gap:0.5rem;">
+        <!-- Left -->
+        <ul class="navbar-nav align-items-center" style="gap:0.4rem;">
             <li class="nav-item">
-                <button class="pushmenu-btn" data-widget="pushmenu" role="button" style="background:transparent;border:none;width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#005F73;cursor:pointer;transition:background 0.2s;" onmouseover="this.style.background='#F0FAF9'" onmouseout="this.style.background='transparent'">
-                    <i class="fas fa-bars" style="font-size:1rem;"></i>
-                </button>
+                <a href="#" data-widget="pushmenu" role="button"
+                   style="width:34px;height:34px;border-radius:9px;background:#F8FAFC;border:1px solid #F1F5F9;display:flex;align-items:center;justify-content:center;color:#64748B;text-decoration:none;transition:all 0.2s;"
+                   onmouseover="this.style.background='#F1F5F9'" onmouseout="this.style.background='#F8FAFC'">
+                    <i class="fas fa-bars" style="font-size:0.9rem;"></i>
+                </a>
             </li>
-            <li class="nav-item d-none d-sm-flex align-items-center" style="gap:0.4rem;">
-                <i class="fas fa-home" style="color:#94A3B8;font-size:0.8rem;"></i>
-                <a href="{{ route('admin.dashboard') }}" style="font-size:0.85rem;font-weight:500;color:#94A3B8;text-decoration:none;">Home</a>
-                <span style="color:#CBD5E1;">/</span>
-                <span style="font-size:0.85rem;font-weight:600;color:#005F73;">@yield('page-title', 'Dashboard')</span>
+            <li class="nav-item d-none d-sm-flex align-items-center" style="gap:0.35rem;padding-left:0.5rem;">
+                <i class="fas fa-home" style="color:#CBD5E1;font-size:0.75rem;"></i>
+                <a href="{{ route('admin.dashboard') }}" style="font-size:0.82rem;font-weight:500;color:#94A3B8;text-decoration:none;">Home</a>
+                <i class="fas fa-chevron-right" style="color:#CBD5E1;font-size:0.6rem;"></i>
+                <span style="font-size:0.82rem;font-weight:600;color:var(--accent);">@yield('page-title', 'Dashboard')</span>
             </li>
         </ul>
 
-        <!-- Right navbar links -->
-        <ul class="navbar-nav ml-auto align-items-center" style="gap:0.5rem;">
+        <!-- Right -->
+        <ul class="navbar-nav ml-auto align-items-center" style="gap:0.4rem;">
             <li class="nav-item">
-                <a class="navbar-icon-btn" data-widget="fullscreen" href="#" role="button" title="Fullscreen"
-                   style="width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#64748B;text-decoration:none;transition:all 0.2s;" onmouseover="this.style.background='#F0FAF9';this.style.color='#005F73'" onmouseout="this.style.background='transparent';this.style.color='#64748B'">
-                    <i class="fas fa-expand-arrows-alt" style="font-size:0.9rem;"></i>
+                <a data-widget="fullscreen" href="#" role="button"
+                   style="width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#94A3B8;text-decoration:none;transition:all 0.2s;"
+                   onmouseover="this.style.background='#F8FAFC'" onmouseout="this.style.background='transparent'">
+                    <i class="fas fa-expand-arrows-alt" style="font-size:0.85rem;"></i>
                 </a>
             </li>
             <li class="nav-item dropdown">
-                <a class="navbar-user-chip dropdown-toggle" data-toggle="dropdown" href="#" id="userDropdown"
-                   style="display:flex;align-items:center;gap:0.55rem;padding:0.35rem 0.9rem 0.35rem 0.45rem;border-radius:9999px;background:#F0FAF9;border:1.5px solid #E0F2F1;color:#005F73;font-size:0.82rem;font-weight:700;cursor:pointer;transition:all 0.2s;text-decoration:none;">
-                    <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#2BB1B1,#005F73);display:flex;align-items:center;justify-content:center;color:white;font-size:0.7rem;font-weight:800;flex-shrink:0;">
+                <a class="dropdown-toggle" data-toggle="dropdown" href="#"
+                   style="display:flex;align-items:center;gap:0.5rem;padding:0.3rem 0.8rem 0.3rem 0.4rem;border-radius:9999px;background:#FFF5F5;border:1px solid #FEE2E2;color:var(--text-dark);font-size:0.82rem;font-weight:600;text-decoration:none;transition:all 0.2s;"
+                   onmouseover="this.style.background='#FEE2E2'" onmouseout="this.style.background='#FFF5F5'">
+                    <div style="width:26px;height:26px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-size:0.68rem;font-weight:800;flex-shrink:0;">
                         {{ strtoupper(substr(auth()->user()->nama_user ?? 'A', 0, 1)) }}
                     </div>
                     <span class="d-none d-md-inline">{{ auth()->user()->nama_user ?? 'Admin' }}</span>
-                    <i class="fas fa-chevron-down" style="font-size:0.65rem;opacity:0.7;"></i>
+                    <i class="fas fa-chevron-down" style="font-size:0.6rem;color:#94A3B8;"></i>
                 </a>
-                <div class="dropdown-menu dropdown-menu-right" style="border:none;border-radius:14px;box-shadow:0 8px 30px rgba(0,95,115,0.15);padding:0.5rem;min-width:200px;margin-top:0.5rem;">
-                    <div style="padding:0.75rem 1rem 0.5rem;border-bottom:1px solid #F0F0F0;margin-bottom:0.4rem;">
-                        <div style="font-weight:700;font-size:0.88rem;color:#2D3E3A;">{{ auth()->user()->nama_user ?? 'Admin' }}</div>
-                        <div style="font-size:0.78rem;color:#94A3B8;">{{ ucfirst(auth()->user()->role ?? '') }}</div>
+                <div class="dropdown-menu dropdown-menu-right"
+                     style="border:1px solid #F1F5F9;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,0.1);padding:0.5rem;min-width:195px;margin-top:0.4rem;">
+                    <div style="padding:0.65rem 0.9rem 0.5rem;border-bottom:1px solid #F8FAFC;margin-bottom:0.3rem;">
+                        <div style="font-weight:700;font-size:0.85rem;color:var(--text-dark);">{{ auth()->user()->nama_user ?? 'Admin' }}</div>
+                        <div style="font-size:0.75rem;color:#94A3B8;">{{ ucfirst(auth()->user()->role ?? '') }}</div>
                     </div>
-                    <a href="{{ route('admin.profile') }}" class="dropdown-item" style="border-radius:10px;padding:0.6rem 1rem;font-size:0.85rem;font-weight:500;color:#2D3E3A;display:flex;align-items:center;gap:0.5rem;">
-                        <i class="fas fa-user" style="width:16px;color:#005F73;"></i> Profil Saya
+                    <a href="{{ route('admin.profile') }}" class="dropdown-item"
+                       style="border-radius:9px;padding:0.55rem 0.9rem;font-size:0.84rem;font-weight:500;color:var(--text-dark);display:flex;align-items:center;gap:0.5rem;">
+                        <i class="fas fa-user" style="width:14px;color:var(--accent);font-size:0.8rem;"></i> Profil Saya
                     </a>
-                    <div style="border-top:1px solid #F0F0F0;margin:0.4rem 0;"></div>
-                    <a href="{{ route('logout') }}" class="dropdown-item" style="border-radius:10px;padding:0.6rem 1rem;font-size:0.85rem;font-weight:500;color:#DC2626;display:flex;align-items:center;gap:0.5rem;"
-                       onclick="event.preventDefault(); document.getElementById('logout-form').submit();">
-                        <i class="fas fa-sign-out-alt" style="width:16px;"></i> Logout
+                    <div style="border-top:1px solid #F8FAFC;margin:0.3rem 0;"></div>
+                    <a href="{{ route('logout') }}" class="dropdown-item"
+                       style="border-radius:9px;padding:0.55rem 0.9rem;font-size:0.84rem;font-weight:500;color:#DC2626;display:flex;align-items:center;gap:0.5rem;"
+                       onclick="event.preventDefault(); document.getElementById('logout-form-nav').submit();">
+                        <i class="fas fa-sign-out-alt" style="width:14px;font-size:0.8rem;"></i> Logout
                     </a>
-                    <form id="logout-form" action="{{ route('logout') }}" method="POST" class="d-none">
-                        @csrf
-                    </form>
+                    <form id="logout-form-nav" action="{{ route('logout') }}" method="POST" class="d-none">@csrf</form>
                 </div>
             </li>
         </ul>
     </nav>
-    <!-- /.navbar -->
 
-    <!-- Main Sidebar Container -->
-    <aside class="main-sidebar sidebar-dark-primary elevation-4">
-        <!-- Brand Logo -->
-        <a href="{{ route('admin.dashboard') }}" class="brand-link">
-            <i class="fas fa-tshirt brand-image"></i>
-            <span class="brand-text font-weight-light">Sofia Laundry</span>
+    <!-- Sidebar -->
+    <aside class="main-sidebar sidebar-dark-primary elevation-0">
+        <!-- Brand -->
+        <a href="{{ route('admin.dashboard') }}" class="brand-link" style="text-decoration:none;">
+            <div class="brand-logo-icon">
+                <i class="fas fa-tshirt"></i>
+            </div>
+            <span class="brand-text">Sofia Laundry</span>
         </a>
 
-        <!-- Sidebar -->
         <div class="sidebar">
-            <!-- Sidebar user panel -->
-            <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+            <!-- User panel -->
+            <div class="user-panel mt-2 pb-2 mb-2 d-flex align-items-center">
                 <div class="image">
-                    <i class="fas fa-user-circle fa-2x text-white"></i>
+                    <i class="fas fa-user-circle" style="font-size:2rem;color:var(--accent);"></i>
                 </div>
-                <div class="info">
-                    <a href="#" class="d-block">{{ auth()->user()->nama_user ?? 'Admin' }}</a>
-                    <span class="badge badge-light">{{ ucfirst(auth()->user()->role ?? '') }}</span>
+                <div class="info" style="padding-left:0.75rem;">
+                    <a href="#" class="d-block" style="font-weight:700;color:var(--text-dark);font-size:0.88rem;text-decoration:none;">
+                        {{ auth()->user()->nama_user ?? 'Admin' }}
+                    </a>
+                    <span class="role-badge">{{ ucfirst(auth()->user()->role ?? '') }}</span>
                 </div>
             </div>
-
-            <!-- Sidebar Menu -->
-            <nav class="mt-2">
+            <!-- Menu -->
+            <nav class="mt-1">
                 <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
 
                     @if(auth()->user()->role === 'admin')
                     <li class="nav-item">
                         <a href="{{ route('admin.dashboard') }}" class="nav-link {{ request()->routeIs('admin.dashboard') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-tachometer-alt"></i>
-                            <p>Lihat Dashboard</p>
+                            <p>Dashboard</p>
                         </a>
                     </li>
 
@@ -528,21 +456,21 @@
                     <li class="nav-item">
                         <a href="{{ route('admin.pelanggans.index') }}" class="nav-link {{ request()->routeIs('admin.pelanggans.*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-users"></i>
-                            <p>Kelola Data Pelanggan</p>
+                            <p>Data Pelanggan</p>
                         </a>
                     </li>
 
                     <li class="nav-item">
                         <a href="{{ route('admin.layanans.index') }}" class="nav-link {{ request()->routeIs('admin.layanans.*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-concierge-bell"></i>
-                            <p>Kelola Data Layanan</p>
+                            <p>Data Layanan</p>
                         </a>
                     </li>
 
                     <li class="nav-item">
                         <a href="{{ route('admin.stok_barangs.index') }}" class="nav-link {{ request()->routeIs('admin.stok_barangs.*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-boxes"></i>
-                            <p>Kelola Stok Barang</p>
+                            <p>Stok Barang</p>
                         </a>
                     </li>
 
@@ -553,7 +481,7 @@
                             <i class="nav-icon fas fa-satellite-dish"></i>
                             <p>Update Status Cucian</p>
                             @php $aktif = \App\Models\Transaksi::whereNotIn('status', ['diambil'])->count(); @endphp
-                            @if ($aktif > 0)
+                            @if($aktif > 0)
                             <span class="badge badge-primary right">{{ $aktif }}</span>
                             @endif
                         </a>
@@ -563,21 +491,17 @@
                         <a href="{{ route('admin.bookings.index') }}" class="nav-link {{ request()->routeIs('admin.bookings.*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-calendar-check"></i>
                             <p>Kelola Booking</p>
-                            @php
-                                $pendingCount = \App\Models\Booking::where('status', 'pending')->count();
-                            @endphp
-                            @if ($pendingCount > 0)
+                            @php $pendingCount = \App\Models\Booking::where('status', 'pending')->count(); @endphp
+                            @if($pendingCount > 0)
                             <span class="badge badge-warning right">{{ $pendingCount }}</span>
                             @endif
                         </a>
                     </li>
 
-
-
                     <li class="nav-item">
                         <a href="{{ route('admin.transaksis.index') }}" class="nav-link {{ request()->routeIs('admin.transaksis.*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-cash-register"></i>
-                            <p>Buat Transaksi Laundry</p>
+                            <p>Buat Transaksi</p>
                         </a>
                     </li>
 
@@ -593,7 +517,7 @@
                             <i class="nav-icon fas fa-credit-card"></i>
                             <p>Catat Pembayaran</p>
                             @php $belumLunas = \App\Models\Pembayaran::where('status_bayar','belum')->count(); @endphp
-                            @if ($belumLunas > 0)
+                            @if($belumLunas > 0)
                             <span class="badge badge-danger right">{{ $belumLunas }}</span>
                             @endif
                         </a>
@@ -605,14 +529,14 @@
                     <li class="nav-item">
                         <a href="{{ route('admin.laporan.transaksi.index') }}" class="nav-link {{ request()->routeIs('admin.laporan.transaksi.*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-file-invoice"></i>
-                            <p>Cetak Laporan Transaksi</p>
+                            <p>Laporan Transaksi</p>
                         </a>
                     </li>
 
                     <li class="nav-item">
                         <a href="{{ route('admin.laporan.pertahun.index') }}" class="nav-link {{ request()->routeIs('admin.laporan.pertahun.*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-calendar-alt"></i>
-                            <p>Cetak Laporan Pertahun</p>
+                            <p>Laporan Pertahun</p>
                         </a>
                     </li>
 
@@ -636,35 +560,35 @@
                     <li class="nav-item">
                         <a href="{{ route('admin.users.index') }}" class="nav-link {{ request()->routeIs('admin.users.*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-user-shield"></i>
-                            <p>Kelola Data Pengguna</p>
+                            <p>Kelola Pengguna</p>
                         </a>
                     </li>
-
-
                     @endif
 
-                    <li class="nav-header">SISTEM</li>
+                    <li class="nav-header">LAINNYA</li>
+
                     <li class="nav-item">
                         <a href="{{ route('admin.profile') }}" class="nav-link {{ request()->routeIs('admin.profile*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-user-cog"></i>
                             <p>Profil & Pengaturan</p>
                         </a>
                     </li>
+
                     <li class="nav-item">
                         <a href="{{ route('landing.index') }}" class="nav-link" target="_blank">
                             <i class="nav-icon fas fa-globe"></i>
-                            <p>Lihat Landing Page</p>
+                            <p>Landing Page</p>
                         </a>
                     </li>
+
                     <li class="nav-item">
                         <a href="#" class="nav-link"
-                           onclick="event.preventDefault(); document.getElementById('logout-form-sidebar').submit();">
-                            <i class="nav-icon fas fa-sign-out-alt"></i>
+                           onclick="event.preventDefault(); document.getElementById('logout-form-sidebar').submit();"
+                           style="color:#DC2626 !important;">
+                            <i class="nav-icon fas fa-sign-out-alt" style="color:#DC2626 !important;"></i>
                             <p>Logout</p>
                         </a>
-                        <form id="logout-form-sidebar" action="{{ route('logout') }}" method="POST" class="d-none">
-                            @csrf
-                        </form>
+                        <form id="logout-form-sidebar" action="{{ route('logout') }}" method="POST" class="d-none">@csrf</form>
                     </li>
                 </ul>
             </nav>
@@ -677,87 +601,79 @@
         <div class="content-header">
             <div class="container-fluid">
                 <div class="row align-items-center">
-                    <div class="col-sm-8">
-                        <div style="display:flex;align-items:center;gap:0.75rem;">
-                            <div style="width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,0.18);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-                                <i class="fas fa-tachometer-alt" style="color:#ffffff;font-size:1.1rem;"></i>
+                    <div class="col-sm-7">
+                        <div style="display:flex;align-items:center;gap:0.6rem;">
+                            <div style="width:36px;height:36px;border-radius:10px;background:#FEE2E2;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <i class="fas fa-tachometer-alt" style="color:var(--accent);font-size:0.9rem;"></i>
                             </div>
                             <div>
-                                <h1 class="m-0" style="font-size:1.22rem;font-weight:800;color:#fff;letter-spacing:-0.3px;">@yield('page-title', 'Dashboard')</h1>
-                                <div style="font-size:0.78rem;color:rgba(255,255,255,0.72);margin-top:2px;">@yield('page-subtitle', 'Laundry Sofia Management System')</div>
+                                <h1 style="font-size:1.1rem;font-weight:800;color:var(--text-dark);margin:0;">@yield('page-title', 'Dashboard')</h1>
+                                <div style="font-size:0.75rem;color:var(--text-muted);margin-top:1px;">@yield('page-subtitle', 'Sofia Laundry Management System')</div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-sm-4 d-none d-sm-block text-right">
-                        <span style="display:inline-flex;align-items:center;gap:0.4rem;font-size:0.8rem;color:rgba(255,255,255,0.75);font-weight:500;">
-                            <i class="fas fa-home" style="font-size:0.72rem;"></i>
-                            <span>Home</span>
-                            <i class="fas fa-chevron-right" style="font-size:0.65rem;opacity:0.6;"></i>
-                            <span style="color:#ffffff;font-weight:700;">@yield('page-title', 'Dashboard')</span>
-                        </span>
+                    <div class="col-sm-5 d-none d-sm-block text-right">
+                        <ol class="breadcrumb float-sm-right" style="background:transparent;padding:0;margin:0;">
+                            @section('breadcrumb')
+                            <li class="breadcrumb-item"><a href="{{ route('admin.dashboard') }}">Home</a></li>
+                            <li class="breadcrumb-item active">@yield('page-title', 'Dashboard')</li>
+                            @show
+                        </ol>
                     </div>
                 </div>
             </div>
         </div>
-        <!-- /.content-header -->
 
         <!-- Main content -->
         <section class="content">
             <div class="container-fluid">
                 @if(session('success'))
-                    <div class="alert alert-success alert-dismissible fade show" role="alert">
-                        <i class="fas fa-check-circle"></i> {{ session('success') }}
-                        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-                            <span aria-hidden="true">&times;</span>
-                        </button>
-                    </div>
+                <div class="alert alert-success alert-dismissible fade show" role="alert" style="border-radius:10px;border:none;background:#D1FAE5;color:#065F46;">
+                    <i class="fas fa-check-circle mr-2"></i> {{ session('success') }}
+                    <button type="button" class="close" data-dismiss="alert"><span>&times;</span></button>
+                </div>
                 @endif
 
                 @if(session('error'))
-                    <div class="alert alert-danger alert-dismissible fade show" role="alert">
-                        <i class="fas fa-exclamation-circle"></i> {{ session('error') }}
-                        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-                            <span aria-hidden="true">&times;</span>
-                        </button>
-                    </div>
+                <div class="alert alert-danger alert-dismissible fade show" role="alert" style="border-radius:10px;border:none;background:#FEE2E2;color:#991B1B;">
+                    <i class="fas fa-exclamation-circle mr-2"></i> {{ session('error') }}
+                    <button type="button" class="close" data-dismiss="alert"><span>&times;</span></button>
+                </div>
+                @endif
+
+                @if(session('info'))
+                <div class="alert alert-info alert-dismissible fade show" role="alert" style="border-radius:10px;border:none;background:#DBEAFE;color:#1E40AF;">
+                    <i class="fas fa-info-circle mr-2"></i> {{ session('info') }}
+                    <button type="button" class="close" data-dismiss="alert"><span>&times;</span></button>
+                </div>
                 @endif
 
                 @yield('content')
             </div>
         </section>
-        <!-- /.content -->
     </div>
-    <!-- /.content-wrapper -->
 
     <!-- Footer -->
-    <footer class="main-footer" style="background: linear-gradient(135deg, #005F73 0%, #004B5B 100%); color: #fff; border-top: none; padding: .75rem 1.5rem;">
+    <footer class="main-footer">
         <div class="d-flex justify-content-between align-items-center">
             <div>
-                <i class="fas fa-tshirt mr-2" style="opacity:.7;"></i>
-                <strong>Sofia Laundry</strong>
-                <span style="opacity:.6; font-size:.82rem; margin-left:.5rem;">&copy; {{ date('Y') }} — Laundry Management System</span>
-            </div>
-            <div style="font-size:.8rem; opacity:.7;">
-                Version 1.0.0
-            </div>
+                <i class="fas fa-tshirt mr-1" style="color:var(--accent);"></i>
+                <strong style="color:var(--text-dark);">Sofia Laundry</strong>
+                <span style="color:#94A3B8;font-size:0.8rem;margin-left:0.4rem;">&copy; {{ date('Y') }}</span>
+            </div>            <div style="font-size:0.78rem;color:#94A3B8;">v1.0.0</div>
         </div>
     </footer>
 </div>
-<!-- ./wrapper -->
 
-<!-- jQuery -->
+<!-- Scripts -->
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<!-- Bootstrap 4 -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
-<!-- AdminLTE App -->
 <script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
-<!-- DataTables -->
 <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
 <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap4.min.js"></script>
-<!-- SweetAlert2 -->
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-<!-- Select2 -->
 <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
 <script>
     $.ajaxSetup({
         headers: {

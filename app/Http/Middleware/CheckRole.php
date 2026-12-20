@@ -17,10 +17,6 @@ class CheckRole
         }
 
         if (!in_array($user->role, $roles)) {
-            if ($user->role === 'customer') {
-                return redirect()->route('customer.dashboard');
-            }
-
             if ($user->role === 'pimpinan') {
                 return redirect()->route('admin.laporan.transaksi.index');
             }

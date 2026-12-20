@@ -26,7 +26,6 @@ Route::get('/', function () {
     }
     $user = Auth::user();
     return match ($user->role) {
-        'customer' => redirect()->route('customer.dashboard'),
         'pimpinan' => redirect()->route('admin.laporan.transaksi.index'),
         default    => redirect()->route('admin.dashboard'),
     };

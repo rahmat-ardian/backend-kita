@@ -7,21 +7,14 @@
 
 @push('styles')
 <style>
-    :root {
-        --primary-sofia: #2BB1B1;
-        --secondary-sofia: #E0F2F1;
-        --tertiary-sofia: #005F73;
-        --dark-sofia: #2D3E3A;
-    }
-
     /* Hero Banner */
     .dashboard-hero {
-        background: linear-gradient(135deg, var(--tertiary-sofia) 0%, #004B5B 100%);
+        background: linear-gradient(135deg, #C0152A 0%, #9B0E21 100%);
         border-radius: 24px;
         padding: 2.2rem;
         color: #ffffff;
         margin-bottom: 2rem;
-        box-shadow: 0 14px 35px rgba(0, 95, 115, 0.18);
+        box-shadow: 0 14px 35px rgba(192, 21, 42, 0.18);
         position: relative;
         overflow: hidden;
     }
@@ -29,11 +22,9 @@
     .dashboard-hero::after {
         content: '';
         position: absolute;
-        right: -30px;
-        bottom: -30px;
-        width: 220px;
-        height: 220px;
-        background: rgba(255, 255, 255, 0.06);
+        right: -30px; bottom: -30px;
+        width: 220px; height: 220px;
+        background: rgba(255,255,255,0.06);
         border-radius: 50%;
         pointer-events: none;
     }
@@ -46,17 +37,17 @@
     }
 
     .hero-subtitle {
-        color: rgba(255, 255, 255, 0.85);
+        color: rgba(255,255,255,0.85);
         font-size: 0.98rem;
         max-width: 620px;
         margin-bottom: 1.5rem;
     }
 
     .hero-actions .btn-action {
-        background: rgba(255, 255, 255, 0.15);
+        background: rgba(255,255,255,0.15);
         backdrop-filter: blur(10px);
         color: #ffffff;
-        border: 1px solid rgba(255, 255, 255, 0.25);
+        border: 1px solid rgba(255,255,255,0.25);
         font-weight: 600;
         padding: 0.55rem 1.25rem;
         border-radius: 9999px;
@@ -70,12 +61,12 @@
 
     .hero-actions .btn-action:hover {
         background: #ffffff;
-        color: var(--tertiary-sofia);
+        color: #C0152A;
         transform: translateY(-2px);
     }
 
     .hero-date-badge {
-        background: rgba(0, 0, 0, 0.2);
+        background: rgba(0,0,0,0.2);
         padding: 0.5rem 1.1rem;
         border-radius: 9999px;
         font-size: 0.85rem;
@@ -85,7 +76,7 @@
         gap: 0.5rem;
     }
 
-    /* KPI Stat Cards */
+    /* KPI Cards */
     .kpi-card {
         background: #ffffff;
         border-radius: 20px;
@@ -96,14 +87,14 @@
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);
+        box-shadow: 0 4px 18px rgba(0,0,0,0.03);
         margin-bottom: 1.25rem;
     }
 
     .kpi-card:hover {
         transform: translateY(-4px);
-        box-shadow: 0 12px 28px rgba(0, 95, 115, 0.1);
-        border-color: var(--primary-sofia);
+        box-shadow: 0 12px 28px rgba(192,21,42,0.1);
+        border-color: #C0152A;
     }
 
     .kpi-header {
@@ -114,19 +105,16 @@
     }
 
     .kpi-icon-box {
-        width: 46px;
-        height: 46px;
+        width: 46px; height: 46px;
         border-radius: 14px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        display: flex; align-items: center; justify-content: center;
         font-size: 1.2rem;
     }
 
-    .kpi-icon-teal { background-color: #E0F2F1; color: #005F73; }
-    .kpi-icon-green { background-color: #D1FAE5; color: #059669; }
-    .kpi-icon-amber { background-color: #FEF3C7; color: #D97706; }
-    .kpi-icon-rose { background-color: #FFE4E6; color: #E11D48; }
+    .kpi-icon-red    { background-color: #FEE2E2; color: #C0152A; }
+    .kpi-icon-green  { background-color: #D1FAE5; color: #059669; }
+    .kpi-icon-amber  { background-color: #FEF3C7; color: #D97706; }
+    .kpi-icon-rose   { background-color: #FFE4E6; color: #E11D48; }
     .kpi-icon-purple { background-color: #EDE9FE; color: #7C3AED; }
 
     .kpi-label {
@@ -148,7 +136,7 @@
     .kpi-link {
         font-size: 0.8rem;
         font-weight: 600;
-        color: var(--tertiary-sofia);
+        color: #C0152A;
         text-decoration: none;
         display: inline-flex;
         align-items: center;
@@ -156,16 +144,14 @@
         margin-top: 0.5rem;
     }
 
-    .kpi-link:hover {
-        color: var(--primary-sofia);
-    }
+    .kpi-link:hover { color: #9B0E21; }
 
     /* Section Cards */
     .sofia-card {
         background: #ffffff;
         border-radius: 20px;
         border: 1px solid #E2E8F0;
-        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);
+        box-shadow: 0 4px 18px rgba(0,0,0,0.03);
         margin-bottom: 1.5rem;
         overflow: hidden;
     }
@@ -208,7 +194,7 @@
         color: #334155;
     }
 
-    /* User Profile Widget */
+    /* Profile Widget */
     .profile-widget {
         text-align: center;
         padding: 1.75rem 1.5rem;
@@ -216,17 +202,14 @@
     }
 
     .profile-avatar {
-        width: 70px;
-        height: 70px;
+        width: 70px; height: 70px;
         border-radius: 50%;
-        background: var(--tertiary-sofia);
+        background: #C0152A;
         color: #ffffff;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        display: flex; align-items: center; justify-content: center;
         font-size: 1.8rem;
         margin: 0 auto 1rem;
-        box-shadow: 0 8px 20px rgba(0, 95, 115, 0.2);
+        box-shadow: 0 8px 20px rgba(192,21,42,0.2);
     }
 </style>
 @endpush
@@ -274,7 +257,7 @@
         <div class="kpi-card">
             <div class="kpi-header">
                 <span class="kpi-label">Pendapatan Hari Ini</span>
-                <div class="kpi-icon-box kpi-icon-teal">
+                <div class="kpi-icon-box kpi-icon-red">
                     <i class="fas fa-wallet"></i>
                 </div>
             </div>
@@ -373,7 +356,7 @@
         <div class="kpi-card">
             <div class="kpi-header">
                 <span class="kpi-label">Total Pelanggan</span>
-                <div class="kpi-icon-box kpi-icon-teal">
+                <div class="kpi-icon-box kpi-icon-red">
                     <i class="fas fa-users"></i>
                 </div>
             </div>
@@ -389,7 +372,7 @@
         <div class="kpi-card">
             <div class="kpi-header">
                 <span class="kpi-label">Status System</span>
-                <div class="kpi-icon-box kpi-icon-teal">
+                <div class="kpi-icon-box kpi-icon-red">
                     <i class="fas fa-shield-alt"></i>
                 </div>
             </div>
@@ -405,7 +388,7 @@
         <div class="sofia-card">
             <div class="sofia-card-header">
                 <h3 class="sofia-card-title">
-                    <i class="fas fa-satellite-dish" style="color: var(--tertiary-sofia);"></i>
+                    <i class="fas fa-satellite-dish" style="color:#C0152A;"></i>
                     Status Laundry Aktif (Monitoring Real-time)
                 </h3>
                 <a href="{{ route('admin.monitoring.index') }}" class="btn btn-sm btn-outline-primary rounded-pill px-3 fw-semibold">
@@ -434,7 +417,7 @@
                                 $label = $statusDetailLabels[$trx->status_detail] ?? '-';
                             @endphp
                             <tr>
-                                <td><strong style="color: var(--tertiary-sofia);">#{{ str_pad($trx->id_transaksi, 6, '0', STR_PAD_LEFT) }}</strong></td>
+                                <td><strong style="color:#C0152A;">#{{ str_pad($trx->id_transaksi, 6, '0', STR_PAD_LEFT) }}</strong></td>
                                 <td>
                                     <div class="fw-semibold text-dark">{{ $trx->pelanggan->nama_pelanggan ?? '-' }}</div>
                                     <small class="text-muted">{{ $trx->pelanggan->no_hp ?? '' }}</small>
@@ -447,7 +430,7 @@
                                     </span>
                                 </td>
                                 <td class="text-end">
-                                    <a href="{{ route('admin.monitoring.index') }}" class="btn btn-xs btn-primary rounded-pill px-3 py-1" style="background-color: var(--tertiary-sofia); border:none;">
+                                    <a href="{{ route('admin.monitoring.index') }}" class="btn btn-xs btn-primary rounded-pill px-3 py-1" style="background-color:#C0152A;border:none;">
                                         <i class="fas fa-edit me-1"></i> Update
                                     </a>
                                 </td>
@@ -475,10 +458,10 @@
         <div class="sofia-card">
             <div class="sofia-card-header">
                 <h3 class="sofia-card-title">
-                    <i class="fas fa-users" style="color: var(--tertiary-sofia);"></i>
+                    <i class="fas fa-users" style="color:#C0152A;"></i>
                     Pelanggan Terbaru Pendaftar
                 </h3>
-                <a href="{{ route('admin.pelanggans.index') }}" class="btn btn-sm btn-link text-decoration-none fw-semibold" style="color: var(--tertiary-sofia);">Lihat Semua</a>
+                <a href="{{ route('admin.pelanggans.index') }}" class="btn btn-sm btn-link text-decoration-none fw-semibold" style="color:#C0152A;">Lihat Semua</a>
             </div>
             <div class="card-body p-0">
                 <div class="table-responsive">

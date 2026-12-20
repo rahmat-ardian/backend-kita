@@ -16,11 +16,10 @@
 
     <style>
         :root {
-            --primary: #2BB1B1;
-            --secondary: #E0F2F1;
-            --tertiary: #005F73;
+            --primary: #C0152A;
+            --secondary: #FEE2E2;
+            --tertiary: #C0152A;
             --neutral-bg: #F8FAFC;
-            --dark-bg: #2D3E3A;
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -41,7 +40,7 @@
         .login-banner-side {
             flex: 1.1;
             position: relative;
-            background: linear-gradient(135deg, rgba(0, 95, 115, 0.85), rgba(45, 62, 58, 0.9)),
+            background: linear-gradient(135deg, rgba(192, 21, 42, 0.88), rgba(100, 10, 20, 0.92)),
                         url("{{ asset('assets/images/login.png') }}") center/cover no-repeat;
             display: flex;
             flex-direction: column;
@@ -50,7 +49,6 @@
             color: #ffffff;
         }
 
-        /* Fallback if local image not found */
         .login-banner-side::before {
             content: '';
             position: absolute;
@@ -81,9 +79,7 @@
             font-size: 1.25rem;
         }
 
-        .banner-content {
-            max-width: 500px;
-        }
+        .banner-content { max-width: 500px; }
 
         .banner-tagline {
             font-family: 'Montserrat', sans-serif;
@@ -93,9 +89,7 @@
             margin-bottom: 1.25rem;
         }
 
-        .banner-tagline span {
-            color: var(--primary);
-        }
+        .banner-tagline span { color: #FECACA; }
 
         .banner-desc {
             font-size: 1rem;
@@ -104,10 +98,7 @@
             margin-bottom: 2rem;
         }
 
-        .banner-features {
-            display: flex;
-            gap: 1.5rem;
-        }
+        .banner-features { display: flex; gap: 1.5rem; }
 
         .banner-feature-item {
             background: rgba(255, 255, 255, 0.12);
@@ -142,9 +133,7 @@
             max-width: 420px;
         }
 
-        .form-header {
-            margin-bottom: 2.2rem;
-        }
+        .form-header { margin-bottom: 2.2rem; }
 
         .form-title {
             font-family: 'Montserrat', sans-serif;
@@ -154,14 +143,11 @@
             margin-bottom: 0.5rem;
         }
 
-        .form-subtitle {
-            color: #64748B;
-            font-size: 0.92rem;
-        }
+        .form-subtitle { color: #64748B; font-size: 0.92rem; }
 
         .user-badge {
-            background-color: var(--secondary);
-            color: var(--tertiary);
+            background-color: #FEE2E2;
+            color: #C0152A;
             font-weight: 700;
             font-size: 0.8rem;
             padding: 0.35rem 0.9rem;
@@ -188,12 +174,12 @@
         }
 
         .form-control:focus {
-            border-color: var(--tertiary);
-            box-shadow: 0 0 0 4px rgba(0, 95, 115, 0.12);
+            border-color: #C0152A;
+            box-shadow: 0 0 0 4px rgba(192, 21, 42, 0.1);
         }
 
         .btn-sofia-submit {
-            background-color: var(--tertiary);
+            background-color: #C0152A;
             color: #ffffff;
             font-weight: 700;
             font-family: 'Montserrat', sans-serif;
@@ -202,15 +188,15 @@
             border: none;
             width: 100%;
             transition: all 0.25s ease;
-            box-shadow: 0 8px 22px rgba(0, 95, 115, 0.25);
+            box-shadow: 0 8px 22px rgba(192, 21, 42, 0.25);
             font-size: 1rem;
         }
 
         .btn-sofia-submit:hover {
-            background-color: #004B5B;
+            background-color: #9B0E21;
             color: #ffffff;
             transform: translateY(-2px);
-            box-shadow: 0 10px 28px rgba(0, 95, 115, 0.35);
+            box-shadow: 0 10px 28px rgba(192, 21, 42, 0.35);
         }
 
         .back-link {
@@ -225,9 +211,7 @@
             transition: color 0.2s ease;
         }
 
-        .back-link:hover {
-            color: var(--tertiary);
-        }
+        .back-link:hover { color: #C0152A; }
 
         @media (max-width: 992px) {
             .login-banner-side { display: none; }
@@ -274,10 +258,10 @@
         <div class="login-form-wrapper">
             <div class="form-header">
                 <span class="user-badge">
-                    <i class="fas fa-user-shield"></i> Portal Staff & Konsumen
+                    <i class="fas fa-user-shield"></i> Portal Staff
                 </span>
                 <h2 class="form-title">Selamat Datang</h2>
-                <p class="form-subtitle">Masukkan username dan password Anda untuk masuk ke sistem</p>
+                <p class="form-subtitle">Masukkan username dan password untuk masuk ke sistem manajemen</p>
             </div>
 
             @if (session('error'))
