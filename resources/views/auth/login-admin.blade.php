@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Admin — Sofia Laundry</title>
+    <title>Login Admin — Boy Laundry</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -204,7 +204,7 @@
 <div class="login-wrapper">
     <div class="brand">
         <div class="brand-icon"><i class="fas fa-tshirt"></i></div>
-        <h1>Sofia Laundry</h1>
+        <h1>Boy Laundry</h1>
         <p>Sistem Manajemen Laundry</p>
     </div>
 

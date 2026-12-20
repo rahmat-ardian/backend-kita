@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Dashboard Overview — Laundry Sofia')
+@section('title', 'Dashboard Overview — Boy Laundry')
 
 @section('page-title', 'Dashboard Overview')
 @section('page-subtitle', 'Pantau kinerja, transaksi, dan status cucian secara real-time')
@@ -222,7 +222,7 @@
         <div>
             <h1 class="hero-greeting">Selamat Datang, {{ auth()->user()->nama_user ?? 'Admin' }}! 👋</h1>
             <p class="hero-subtitle">
-                Pantau kinerja operasional, arus kas pendapatan, dan status antrean pencucian Laundry Sofia hari ini secara real-time.
+                Pantau kinerja operasional, arus kas pendapatan, dan status antrean pencucian Boy Laundry hari ini secara real-time.
             </p>
         </div>
         <div class="hero-date-badge">

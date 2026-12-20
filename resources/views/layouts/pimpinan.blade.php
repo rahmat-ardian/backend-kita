@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@yield('title', 'Sofia Laundry — Pimpinan')</title>
+    <title>@yield('title', 'Boy Laundry — Pimpinan')</title>
 
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -82,7 +82,7 @@
     <aside class="main-sidebar sidebar-dark-primary elevation-4">
         <a href="{{ route('pimpinan.dashboard') }}" class="brand-link" style="display:flex;align-items:center;gap:.75rem;">
             <i class="fas fa-tshirt" style="font-size:1.4rem;color:#fff;"></i>
-            <span class="brand-text">Sofia Laundry</span>
+            <span class="brand-text">Boy Laundry</span>
         </a>
 
         <div class="sidebar">
@@ -209,7 +209,7 @@
         <div class="d-flex justify-content-between align-items-center">
             <div>
                 <i class="fas fa-tshirt mr-2" style="opacity:.7;"></i>
-                <strong>Sofia Laundry</strong>
+                <strong>Boy Laundry</strong>
                 <span style="opacity:.6;font-size:.82rem;margin-left:.5rem;">&copy; {{ date('Y') }} — Laundry Management System</span>
             </div>
             <div style="font-size:.8rem;opacity:.7;">Version 1.0.0</div>

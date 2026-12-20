@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laundry Sofia — Fresh Precision in Every Fold</title>
+    <title>Boy Laundry — Fresh Precision in Every Fold</title>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -432,7 +432,7 @@
             <span class="d-inline-block rounded-circle bg-opacity-10 p-2" style="background-color: var(--secondary); color: var(--tertiary);">
                 <i class="fas fa-tshirt fs-5"></i>
             </span>
-            Laundry Sofia
+            Boy Laundry
         </a>
         <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenuSofia">
             <span class="navbar-toggler-icon"></span>
@@ -457,7 +457,7 @@
         <div class="row align-items-center g-5">
             <div class="col-lg-6">
                 <div class="hero-badge">
-                    <i class="fas fa-sparkles"></i> #1 Laundry Service in Sofia
+                    <i class="fas fa-sparkles"></i> #1 Boy Laundry Service
                 </div>
                 <h1 class="hero-title">
                     Kesegaran Sempurna untuk <span>Pakaian Anda</span>
@@ -477,7 +477,7 @@
             <div class="col-lg-6">
                 <div class="hero-img-wrapper">
                     <div class="hero-img-inner">
-                        <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=1000&q=80" alt="Laundry Sofia Clean Linen" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=1000&q=80';">
+                        <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=1000&q=80" alt="Boy Laundry Clean Linen" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=1000&q=80';">
                     </div>
                     <div class="eco-badge-card">
                         <div class="eco-icon-circle">
@@ -793,7 +793,7 @@
     <div class="container">
         <div class="row g-4">
             <div class="col-lg-4 me-auto">
-                <div class="footer-brand">Laundry Sofia</div>
+                <div class="footer-brand">Boy Laundry</div>
                 <p class="footer-desc mb-4">
                     Memberikan kesegaran presisi untuk setiap pakaian Anda. Profesional, terpercaya, dan ramah lingkungan sejak 2024.
                 </p>
@@ -821,14 +821,14 @@
             </div>
             <div class="col-lg-3">
                 <h5 class="footer-heading">Hubungi Kami</h5>
-                <p class="small text-slate mb-2"><i class="fas fa-map-marker-alt me-2 text-primary"></i> Sofia City Center, No. 45</p>
+                <p class="small text-slate mb-2"><i class="fas fa-map-marker-alt me-2 text-primary"></i> Boy Laundry Center, No. 45</p>
                 <p class="small text-slate mb-2"><i class="fab fa-whatsapp me-2 text-primary"></i> +62 812-3456-7890</p>
-                <p class="small text-slate mb-2"><i class="fas fa-envelope me-2 text-primary"></i> info@laundrysofia.id</p>
+                <p class="small text-slate mb-2"><i class="fas fa-envelope me-2 text-primary"></i> info@boylaundry.id</p>
             </div>
         </div>
         <div class="footer-bottom d-flex flex-wrap align-items-center justify-content-between gap-3">
             <div>
-                &copy; 2024 Laundry Sofia. All rights reserved. Fresh Precision in every fold.
+                &copy; 2024 Boy Laundry. All rights reserved. Fresh Precision in every fold.
             </div>
             <div class="d-flex gap-3">
                 <a href="#" class="text-slate text-decoration-none">Privacy Policy</a>

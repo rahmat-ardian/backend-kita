@@ -1,4 +1,4 @@
-# 🧺 Sofia Laundry Management System
+# 🧺 Boy Laundry Management System
 
 Sistem manajemen laundry berbasis web yang dibangun dengan **Laravel 12** dan **AdminLTE 3**. Mendukung pengelolaan transaksi, booking, stok barang, laporan, serta notifikasi otomatis via **WhatsApp Gateway**.
 
@@ -526,7 +526,7 @@ File `.env` yang perlu dikonfigurasi:
 
 ```env
 # Aplikasi
-APP_NAME="Sofia Laundry"
+APP_NAME="Boy Laundry"
 APP_URL=http://localhost
 
 # Database

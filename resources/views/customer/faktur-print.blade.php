@@ -143,7 +143,7 @@
         <div class="struk-top"></div>
 
         {{-- Header --}}
-        <div class="s-name">Sofia Laundry</div>
+        <div class="s-name">Boy Laundry</div>
         <div class="s-sub">Jl. Contoh No. 123, Kota Anda</div>
         <div class="s-sub">Telp: +62 812-3456-7890</div>
 
@@ -293,7 +293,7 @@
         {{-- Footer --}}
         <div class="s-foot">Dicetak: {{ now()->format('d/m/Y H:i') }}</div>
         <div class="s-foot" style="margin-top:8px;font-weight:700;">*** Terima kasih ***</div>
-        <div class="s-foot bold" style="font-size:12px;">Sofia Laundry</div>
+        <div class="s-foot bold" style="font-size:12px;">Boy Laundry</div>
         <div class="s-foot">Simpan struk sebagai bukti pembayaran</div>
 
         <div class="struk-bottom"></div>

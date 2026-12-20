@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<title>Laporan Pendapatan - Sofia Laundry</title>
+<title>Laporan Pendapatan - Boy Laundry</title>
 <style>
 * { margin:0; padding:0; box-sizing:border-box; }
 body { font-family:Arial,sans-serif; font-size:10px; color:#333; }
@@ -36,7 +36,7 @@ table tr:nth-child(even) { background:#f8f9fa; }
 <body>
 
 <div class="header">
-    <div class="logo">SOFIA LAUNDRY</div>
+    <div class="logo">BOY LAUNDRY</div>
     <div class="tagline">Laundry Management System</div>
     <div class="alamat">Jl. Contoh Alamat No. 123, Kota | Telp: 0812-3456-7890</div>
     <h2>Laporan Pendapatan</h2>
@@ -128,7 +128,7 @@ table tr:nth-child(even) { background:#f8f9fa; }
 </table>
 
 <div class="footer">
-    Dicetak pada: {{ $tanggal_cetak }} | Sofia Laundry Management System
+    Dicetak pada: {{ $tanggal_cetak }} | Boy Laundry Management System
 </div>
 
 </body>

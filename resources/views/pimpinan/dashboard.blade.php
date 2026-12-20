@@ -29,7 +29,7 @@
                 Selamat datang, {{ auth()->user()->nama_user }} 👋
             </h4>
             <p class="mb-0" style="opacity:.8;font-size:.9rem;">
-                Berikut ringkasan performa Sofia Laundry — {{ now()->isoFormat('dddd, D MMMM Y') }}
+                Berikut ringkasan performa Boy Laundry — {{ now()->isoFormat('dddd, D MMMM Y') }}
             </p>
         </div>
         <div style="opacity:.3;font-size:4rem;">

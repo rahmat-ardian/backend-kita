@@ -423,7 +423,7 @@
             <div class="brand-logo-icon">
                 <i class="fas fa-tshirt"></i>
             </div>
-            <span class="brand-text">Sofia Laundry</span>
+            <span class="brand-text">Boy Laundry</span>
         </a>
 
         <div class="sidebar">
@@ -608,7 +608,7 @@
                             </div>
                             <div>
                                 <h1 style="font-size:1.1rem;font-weight:800;color:var(--text-dark);margin:0;">@yield('page-title', 'Dashboard')</h1>
-                                <div style="font-size:0.75rem;color:var(--text-muted);margin-top:1px;">@yield('page-subtitle', 'Sofia Laundry Management System')</div>
+                                <div style="font-size:0.75rem;color:var(--text-muted);margin-top:1px;">@yield('page-subtitle', 'Boy Laundry Management System')</div>
                             </div>
                         </div>
                     </div>
@@ -658,7 +658,7 @@
         <div class="d-flex justify-content-between align-items-center">
             <div>
                 <i class="fas fa-tshirt mr-1" style="color:var(--accent);"></i>
-                <strong style="color:var(--text-dark);">Sofia Laundry</strong>
+                <strong style="color:var(--text-dark);">Boy Laundry</strong>
                 <span style="color:#94A3B8;font-size:0.8rem;margin-left:0.4rem;">&copy; {{ date('Y') }}</span>
             </div>            <div style="font-size:0.78rem;color:#94A3B8;">v1.0.0</div>
         </div>

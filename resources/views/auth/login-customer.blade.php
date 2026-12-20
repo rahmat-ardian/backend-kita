@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Pelanggan — Sofia Laundry</title>
+    <title>Login Pelanggan — Boy Laundry</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -290,7 +290,7 @@
 
 <div class="left-panel">
     <div class="slide active" id="slide-0">
-        <img src="{{ asset('images/login.png') }}" alt="Sofia Laundry">
+        <img src="{{ asset('images/login.png') }}" alt="Boy Laundry">
         <div class="slide-overlay"></div>
         <div class="slide-content">
             <h2>Cucian Bersih,<br>Wangi & Tepat Waktu</h2>
@@ -298,7 +298,7 @@
         </div>
     </div>
     <div class="slide" id="slide-1">
-        <img src="{{ asset('images/login.png') }}" alt="Sofia Laundry">
+        <img src="{{ asset('images/login.png') }}" alt="Boy Laundry">
         <div class="slide-overlay"></div>
         <div class="slide-content">
             <h2>Pantau Status<br>Laundry Anda</h2>
@@ -306,7 +306,7 @@
         </div>
     </div>
     <div class="slide" id="slide-2">
-        <img src="{{ asset('images/login.png') }}" alt="Sofia Laundry">
+        <img src="{{ asset('images/login.png') }}" alt="Boy Laundry">
         <div class="slide-overlay"></div>
         <div class="slide-content">
             <h2>Notifikasi<br>WhatsApp Otomatis</h2>
@@ -327,7 +327,7 @@
 
     <div class="brand">
         <div class="brand-icon"><i class="fas fa-tshirt"></i></div>
-        <h1>Sofia Laundry</h1>
+        <h1>Boy Laundry</h1>
         <p>Portal Pelanggan</p>
     </div>
 

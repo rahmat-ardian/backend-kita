@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Booking Berhasil — Laundry Sofia</title>
+    <title>Booking Berhasil — Boy Laundry</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -77,7 +77,7 @@
 <nav class="navbar navbar-light bg-white shadow-sm py-3">
     <div class="container">
         <a class="navbar-brand fw-bold text-decoration-none" href="{{ route('landing.index') }}" style="color: var(--tertiary); font-family: 'Montserrat', sans-serif;">
-            <i class="fas fa-tshirt me-2"></i>Laundry Sofia
+            <i class="fas fa-tshirt me-2"></i>Boy Laundry
         </a>
     </div>
 </nav>
@@ -94,7 +94,7 @@
 
                 <div class="alert text-start rounded-3 mb-4" style="background-color: var(--secondary); color: var(--tertiary); border: 1px solid rgba(0,95,115,0.15);">
                     <i class="fas fa-info-circle me-2"></i>
-                    Tim Laundry Sofia akan segera menghubungi Anda melalui WhatsApp untuk konfirmasi penjemputan.
+                    Tim Boy Laundry akan segera menghubungi Anda melalui WhatsApp untuk konfirmasi penjemputan.
                 </div>
 
                 <div class="card bg-light border-0 rounded-4 p-4 text-start mb-4">

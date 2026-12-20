@@ -5,7 +5,7 @@
 @section('body')
 <div class="register-box" style="width:440px;">
     <div class="register-logo">
-        <a href="{{ route('admin.dashboard') }}"><b>Sofia</b> Laundry</a>
+        <a href="{{ route('admin.dashboard') }}"><b>Boy</b> Laundry</a>
     </div>
     <div class="card">
         <div class="card-body register-card-body">

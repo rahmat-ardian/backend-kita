@@ -216,7 +216,7 @@
         <div class="kd-logo">
             <div class="kd-logo-icon">👕</div>
             <div>
-                <div class="kd-brand">Sofia Laundry</div>
+                <div class="kd-brand">Boy Laundry</div>
                 <div class="kd-sub">Kartu Member Pelanggan</div>
             </div>
         </div>

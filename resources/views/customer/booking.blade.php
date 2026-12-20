@@ -259,7 +259,7 @@
                                 </tr>
                                 <tr>
                                     <td style="color:#6b7280;padding:.2rem 0;">Atas Nama</td>
-                                    <td class="fw-semibold">Sofia Laundry</td>
+                                    <td class="fw-semibold">Boy Laundry</td>
                                 </tr>
                                 <tr>
                                     <td style="color:#6b7280;padding:.2rem 0;">Jumlah</td>
@@ -275,7 +275,7 @@
                         <div id="infoQris" class="info-box {{ $metode === 'qris' ? 'show' : '' }}" style="background:#fffbeb;border:1px solid #fde68a;">
                             <div class="fw-bold mb-2 text-warning"><i class="fas fa-qrcode me-2"></i>Scan QRIS untuk Pembayaran</div>
                             <div class="text-center py-2">
-                                <img src="{{ asset('images/qris.jpeg') }}" alt="QRIS Sofia Laundry"
+                                <img src="{{ asset('images/qris.jpeg') }}" alt="QRIS Boy Laundry"
                                     style="max-width:260px;width:100%;border-radius:12px;border:2px solid #e5e7eb;">
                                 <div class="mt-2 small text-muted">Scan menggunakan aplikasi e-wallet atau mobile banking yang mendukung QRIS</div>
                                 <div class="mt-1 fw-bold text-warning" id="qrisJumlah" style="font-size:.9rem;">Total: Rp 0</div>

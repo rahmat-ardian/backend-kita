@@ -96,7 +96,7 @@
 <div class="struk">
 
     {{-- HEADER --}}
-    <div class="store-name">Sofia Laundry</div>
+    <div class="store-name">Boy Laundry</div>
     <div class="store-sub">Jl. Contoh No. 123, Kota Anda</div>
     <div class="store-sub">Telp: +62 812-3456-7890</div>
 
@@ -248,7 +248,7 @@
     <div class="footer-text" style="margin-top:8px;">
         *** Terima kasih telah menggunakan ***
     </div>
-    <div class="footer-text bold">Sofia Laundry</div>
+    <div class="footer-text bold">Boy Laundry</div>
     <div class="footer-text">Simpan struk ini sebagai bukti pembayaran</div>
 
 </div>

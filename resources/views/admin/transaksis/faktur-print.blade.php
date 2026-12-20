@@ -86,7 +86,7 @@ body { font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #1a202
     <table class="hdr" cellpadding="0" cellspacing="0">
         <tr>
             <td width="55%">
-                <div class="brand">Sofia Laundry</div>
+                <div class="brand">Boy Laundry</div>
                 <div class="brand-sub">Jl. Contoh No. 1, Kota &bull; Telp: 0812-3456-7890</div>
                 <div class="brand-sub" style="margin-top:2px;">Faktur Transaksi Laundry</div>
             </td>
@@ -249,7 +249,7 @@ body { font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #1a202
     @endif
 
     <div class="footer">
-        <div class="footer-thank">Terima kasih telah mempercayakan cucian Anda kepada Sofia Laundry</div>
+        <div class="footer-thank">Terima kasih telah mempercayakan cucian Anda kepada Boy Laundry</div>
         <div class="footer-date">Dicetak: {{ now()->format('d/m/Y H:i') }}</div>
     </div>
 

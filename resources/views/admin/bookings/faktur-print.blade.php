@@ -77,7 +77,7 @@
     <div class="header">
         <div class="header-top">
             <div>
-                <div class="brand-name">&#9897; Sofia Laundry</div>
+                <div class="brand-name">&#9897; Boy Laundry</div>
                 <div class="brand-sub">Jl. Contoh No. 123, Kota Anda &nbsp;|&nbsp; +62 812-3456-7890</div>
             </div>
             <div>
@@ -200,7 +200,7 @@
     </div>
 
     <div class="footer">
-        Dicetak {{ now()->format('d F Y H:i') }} &nbsp;|&nbsp; Terima kasih telah menggunakan layanan Sofia Laundry
+        Dicetak {{ now()->format('d F Y H:i') }} &nbsp;|&nbsp; Terima kasih telah menggunakan layanan Boy Laundry
     </div>
 
 </div>

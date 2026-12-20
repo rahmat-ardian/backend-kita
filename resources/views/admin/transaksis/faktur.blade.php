@@ -49,7 +49,7 @@ table.detail-table td, table.detail-table th { padding: .5rem .75rem; }
         <div class="faktur-header">
             <div class="d-flex justify-content-between align-items-start">
                 <div>
-                    <div style="font-size:1.4rem;font-weight:800;letter-spacing:-.5px;">Sofia Laundry</div>
+                    <div style="font-size:1.4rem;font-weight:800;letter-spacing:-.5px;">Boy Laundry</div>
                     <div style="opacity:.8;font-size:.85rem;">Jl. Contoh No. 1, Kota</div>
                 </div>
                 <div class="text-right">

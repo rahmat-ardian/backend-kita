@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login — Laundry Sofia</title>
+    <title>Login — Boy Laundry</title>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -228,7 +228,7 @@
             <div class="banner-logo-icon">
                 <i class="fas fa-tshirt"></i>
             </div>
-            Laundry Sofia
+            Boy Laundry
         </div>
 
         <div class="banner-content">
@@ -249,7 +249,7 @@
         </div>
 
         <div class="banner-footer">
-            &copy; {{ date('Y') }} Laundry Sofia. All rights reserved.
+            &copy; {{ date('Y') }} Boy Laundry. All rights reserved.
         </div>
     </div>
 

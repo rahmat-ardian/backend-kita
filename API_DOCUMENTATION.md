@@ -1,4 +1,4 @@
-# 📱 API Documentation — Sofia Laundry Mobile
+# 📱 API Documentation — Boy Laundry Mobile
 
 > **Base URL:** `https://sofialaundry.web.id/api`  
 > **Format:** JSON  
@@ -28,7 +28,7 @@
 
 ## 📱 Fitur Mobile
 
-Aplikasi mobile Sofia Laundry **hanya untuk pelanggan (customer)**.  
+Aplikasi mobile Boy Laundry **hanya untuk pelanggan (customer)**.  
 Terdapat 2 fitur utama:
 
 ### 1. 📦 Booking Layanan
@@ -784,5 +784,5 @@ Semua membutuhkan header `Authorization: Bearer {token}`.
 
 ---
 
-*Dokumentasi ini untuk pengembang mobile app Sofia Laundry.*  
+*Dokumentasi ini untuk pengembang mobile app Boy Laundry.*  
 *Backend: Laravel 12 · Auth: Laravel Sanctum · Last updated: September 2026*

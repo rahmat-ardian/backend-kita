@@ -13,7 +13,7 @@ use Illuminate\Support\Facades\Route;
 
 /*
 |--------------------------------------------------------------------------
-| API Routes — Sofia Laundry Mobile
+| API Routes — Boy Laundry Mobile
 |--------------------------------------------------------------------------
 | Prefix  : /api
 | Auth    : Sanctum token (Authorization: Bearer {token})

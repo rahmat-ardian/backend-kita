@@ -51,7 +51,7 @@
         <div class="d-flex justify-content-between align-items-start">
             <div>
                 <div style="font-size:1.4rem;font-weight:800;letter-spacing:-0.5px;">
-                    <i class="fas fa-tshirt mr-2"></i>Sofia Laundry
+                    <i class="fas fa-tshirt mr-2"></i>Boy Laundry
                 </div>
                 <div style="opacity:.75;font-size:.85rem;margin-top:.25rem;">Jl. Contoh No. 123, Kota Anda</div>
                 <div style="opacity:.75;font-size:.85rem;">+62 812-3456-7890</div>
@@ -279,7 +279,7 @@
         <div style="font-size:.75rem;color:#9ca3af;">
             Dicetak: {{ now()->format('d F Y, H:i') }}
         </div>
-        <div style="font-size:.75rem;color:#9ca3af;">Terima kasih telah menggunakan Sofia Laundry 🙏</div>
+        <div style="font-size:.75rem;color:#9ca3af;">Terima kasih telah menggunakan Boy Laundry 🙏</div>
     </div>
 </div>
 

@@ -66,7 +66,7 @@
         <div class="d-flex justify-content-between align-items-start">
             <div>
                 <div style="font-size:1.3rem;font-weight:800;">
-                    <i class="fas fa-tshirt me-2"></i>Sofia Laundry
+                    <i class="fas fa-tshirt me-2"></i>Boy Laundry
                 </div>
                 <div style="opacity:.75;font-size:.82rem;margin-top:.2rem;">Jl. Contoh No. 123, Kota Anda</div>
             </div>
