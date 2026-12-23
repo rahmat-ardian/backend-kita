@@ -120,7 +120,7 @@
 <script>
 $(document).ready(function() {
     var table = $('#tablePendapatan').DataTable({
-        language: { url: '//cdn.datatables.net/plug-ins/1.13.6/i18n/id.json' },
+        language: window.dtLangID,
         order: [[2, 'desc']],
         columnDefs: [
             { className: 'text-right', targets: [4, 5] },
