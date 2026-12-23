@@ -77,7 +77,7 @@
 @push('scripts')
 <script>
 $(document).ready(function () {
-    $('#tableUser').DataTable({ language: { url: '//cdn.datatables.net/plug-ins/1.13.6/i18n/id.json' }, paging: false });
+    $('#tableUser').DataTable({ language: window.dtLangID, paging: false });
 
     $('.form-delete').on('submit', function (e) {
         e.preventDefault();

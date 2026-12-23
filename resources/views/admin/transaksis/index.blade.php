@@ -161,7 +161,7 @@
 <script>
 $(document).ready(function() {
     var table = $('#tableTransaksi').DataTable({
-        language: { url: '//cdn.datatables.net/plug-ins/1.13.6/i18n/id.json' },
+        language: window.dtLangID,
         columnDefs: [{ orderable: false, targets: [10] }],
     });
 

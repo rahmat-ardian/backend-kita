@@ -682,6 +682,31 @@
             'Accept': 'application/json'
         }
     });
+
+    // DataTables bahasa Indonesia — inline, tidak butuh CDN
+    window.dtLangID = {
+        "sEmptyTable":     "Tidak ada data yang tersedia pada tabel ini",
+        "sInfo":           "Menampilkan _START_ sampai _END_ dari _TOTAL_ entri",
+        "sInfoEmpty":      "Menampilkan 0 sampai 0 dari 0 entri",
+        "sInfoFiltered":   "(disaring dari _MAX_ entri keseluruhan)",
+        "sInfoPostFix":    "",
+        "sInfoThousands":  ".",
+        "sLengthMenu":     "Tampilkan _MENU_ entri",
+        "sLoadingRecords": "Sedang memuat...",
+        "sProcessing":     "Sedang memproses...",
+        "sSearch":         "Cari:",
+        "sZeroRecords":    "Tidak ditemukan data yang sesuai",
+        "oPaginate": {
+            "sFirst":    "Pertama",
+            "sLast":     "Terakhir",
+            "sNext":     "Selanjutnya",
+            "sPrevious": "Sebelumnya"
+        },
+        "oAria": {
+            "sSortAscending":  ": aktifkan untuk mengurutkan kolom ke atas",
+            "sSortDescending": ": aktifkan untuk mengurutkan kolom ke bawah"
+        }
+    };
 </script>
 
 @stack('scripts')

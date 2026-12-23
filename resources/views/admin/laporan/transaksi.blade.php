@@ -161,7 +161,7 @@ function cetakPDF() {
 
 $(document).ready(function () {
     $('#tableLaporan').DataTable({
-        language: { url: '//cdn.datatables.net/plug-ins/1.13.6/i18n/id.json' },
+        language: window.dtLangID,
         order: [[4, 'desc']],
     });
 });
