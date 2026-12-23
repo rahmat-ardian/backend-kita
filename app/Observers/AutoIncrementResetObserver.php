@@ -23,15 +23,15 @@ class AutoIncrementResetObserver
      */
     public function deleted(Model $model): void
     {
-        $table   = $model->getTable();
-        $pkCol   = $model->getKeyName();
+        $table = $model->getTable();
+        $pkCol = $model->getKeyName();
 
-        // Ambil nilai MAX id yang tersisa
-        $maxId = (int) DB::table($table)->max($pkCol);
-
-        // Set AUTO_INCREMENT ke max + 1 (minimal 1 jika tabel kosong)
-        $next = max(1, $maxId + 1);
-
-        DB::statement("ALTER TABLE `{$table}` AUTO_INCREMENT = {$next}");
+        // Jalankan ALTER TABLE setelah transaksi commit
+        // agar tidak bentrok dengan transaksi yang sedang aktif
+        DB::afterCommit(function () use ($table, $pkCol) {
+            $maxId = (int) DB::table($table)->max($pkCol);
+            $next  = max(1, $maxId + 1);
+            DB::statement("ALTER TABLE `{$table}` AUTO_INCREMENT = {$next}");
+        });
     }
 }
