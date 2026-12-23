@@ -103,33 +103,27 @@ class PelangganWebController extends Controller
 
     public function destroy($id)
     {
-        $pelanggan = Pelanggan::with([
-            'transaksis.detailTransaksi',
-            'transaksis.pembayaran',
-            'transaksis.pengembalian',
-            'bookings.layanans',
-            'user',
-        ])->findOrFail($id);
+        $pelanggan = Pelanggan::findOrFail($id);
 
         try {
             DB::beginTransaction();
 
-            // Hapus relasi transaksi secara manual (hindari constraint error)
-            foreach ($pelanggan->transaksis as $trx) {
-                $trx->pengembalian?->delete();
-                $trx->pembayaran?->delete();
+            // Hapus semua transaksi beserta relasinya
+            foreach ($pelanggan->transaksis()->get() as $trx) {
+                $trx->pengembalian()->delete();
+                $trx->pembayaran()->delete();
                 $trx->detailTransaksi()->delete();
                 $trx->delete();
             }
 
-            // Hapus relasi booking
-            foreach ($pelanggan->bookings as $booking) {
+            // Hapus semua booking beserta relasinya
+            foreach ($pelanggan->bookings()->get() as $booking) {
                 $booking->layanans()->delete();
                 $booking->delete();
             }
 
             // Hapus akun user customer jika ada
-            $pelanggan->user?->delete();
+            User::where('id_pelanggan', $pelanggan->id_pelanggan)->delete();
 
             // Hapus pelanggan
             $pelanggan->delete();
@@ -139,10 +133,8 @@ class PelangganWebController extends Controller
             return redirect()->back()->with('success', 'Data pelanggan beserta seluruh data terkait berhasil dihapus.');
 
         } catch (\Exception $e) {
-            if (DB::transactionLevel() > 0) {
-                DB::rollBack();
-            }
-            return redirect()->back()->with('error', 'Gagal menghapus pelanggan: ' . $e->getMessage());
+            try { DB::rollBack(); } catch (\Exception $re) {}
+            return redirect()->back()->with('error', 'Gagal: ' . $e->getMessage());
         }
     }
 }
