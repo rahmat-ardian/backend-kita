@@ -103,21 +103,45 @@ class PelangganWebController extends Controller
 
     public function destroy($id)
     {
-        DB::beginTransaction();
-        try {
-            $pelanggan = Pelanggan::findOrFail($id);
+        $pelanggan = Pelanggan::with([
+            'transaksis.detailTransaksi',
+            'transaksis.pembayaran',
+            'transaksis.pengembalian',
+            'bookings.layanans',
+            'user',
+        ])->findOrFail($id);
 
-            if ($pelanggan->user) {
-                $pelanggan->user->delete();
+        try {
+            DB::beginTransaction();
+
+            // Hapus relasi transaksi secara manual (hindari constraint error)
+            foreach ($pelanggan->transaksis as $trx) {
+                $trx->pengembalian?->delete();
+                $trx->pembayaran?->delete();
+                $trx->detailTransaksi()->delete();
+                $trx->delete();
             }
 
+            // Hapus relasi booking
+            foreach ($pelanggan->bookings as $booking) {
+                $booking->layanans()->delete();
+                $booking->delete();
+            }
+
+            // Hapus akun user customer jika ada
+            $pelanggan->user?->delete();
+
+            // Hapus pelanggan
             $pelanggan->delete();
 
             DB::commit();
 
-            return redirect()->back()->with('success', 'Data pelanggan beserta akun pengguna berhasil dihapus.');
+            return redirect()->back()->with('success', 'Data pelanggan beserta seluruh data terkait berhasil dihapus.');
+
         } catch (\Exception $e) {
-            DB::rollBack();
+            if (DB::transactionLevel() > 0) {
+                DB::rollBack();
+            }
             return redirect()->back()->with('error', 'Gagal menghapus pelanggan: ' . $e->getMessage());
         }
     }
